@@ -10,16 +10,8 @@ Automatically resize/optimize images the moment they are uploaded to an S3 bucke
 - **AWS IAM** – least-privilege role for Lambda to read/write S3
 
 ## 🏗️ Architecture
-```
-User Upload → S3 (raw-images bucket)
-                 │
-                 ▼ (S3 Event Trigger)
-            AWS Lambda (resize function)
-                 │
-                 ▼
-        S3 (resized-images bucket)
-```
-*(Insert your architecture diagram image here — draw.io / Excalidraw / AWS icons work well)*
+![Architecture Diagram](architecture-diagram.png)<img width="2720" height="1680" alt="serverless_image_resizer_architecture" src="https://github.com/user-attachments/assets/1f2b8c2e-c07e-4476-bec4-ffb21b0b8ea7" />
+
 
 ## ⚙️ How It Works
 1. User uploads an image to the `raw-images` S3 bucket.
